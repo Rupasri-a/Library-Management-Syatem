@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Book</title>
+</head>
+<body>
+    <h2>Add Book</h2>
+
+    <form action="MainServlet" method="post">
+        ISBN:
+        <input type="text" name="isbn" /><br><br>
+
+        Book Name:
+        <input type="text" name="bookName" /><br><br>
+
+        Book Type:
+        <select name="bookType">
+            <option value="G">General</option>
+            <option value="T">Technical</option>
+        </select><br><br>
+
+        Author Name:
+        <input type="text" name="authorName" /><br><br>
+
+        Cost:
+        <input type="text" name="cost" /><br><br>
+
+        <input type="submit" value="Add Book" />
+    </form>
+</body>
+</html>
